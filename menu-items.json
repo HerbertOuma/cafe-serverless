@@ -1,0 +1,112 @@
+{
+  "cafe-menu": [
+    {
+      "PutRequest": {
+        "Item": {
+          "id": {
+            "N": "1"
+          },
+          "name": {
+            "S": "Croissant"
+          },
+          "description": {
+            "S": "Buttery, flaky, baked fresh every morning"
+          },
+          "price": {
+            "S": "3.50"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "id": {
+            "N": "2"
+          },
+          "name": {
+            "S": "Blueberry Muffin"
+          },
+          "description": {
+            "S": "Loaded with wild blueberries"
+          },
+          "price": {
+            "S": "3.25"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "id": {
+            "N": "3"
+          },
+          "name": {
+            "S": "Chocolate Chip Cookie"
+          },
+          "description": {
+            "S": "Warm and chewy"
+          },
+          "price": {
+            "S": "2.00"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "id": {
+            "N": "4"
+          },
+          "name": {
+            "S": "Apple Pie Slice"
+          },
+          "description": {
+            "S": "Grandma's recipe with cinnamon"
+          },
+          "price": {
+            "S": "4.75"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "id": {
+            "N": "5"
+          },
+          "name": {
+            "S": "Coffee"
+          },
+          "description": {
+            "S": "House blend, freshly brewed"
+          },
+          "price": {
+            "S": "2.50"
+          }
+        }
+      }
+    },
+    {
+      "PutRequest": {
+        "Item": {
+          "id": {
+            "N": "6"
+          },
+          "name": {
+            "S": "Hot Chocolate"
+          },
+          "description": {
+            "S": "Made with real cocoa and whipped cream"
+          },
+          "price": {
+            "S": "3.00"
+          }
+        }
+      }
+    }
+  ]
+}
